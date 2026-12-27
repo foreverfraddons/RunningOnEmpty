@@ -1,5 +1,7 @@
 # Running on Empty
 
+**This addon has moved into [Eye Contact](https://github.com/foreverfraddons/eyecontact) (0.3.0). Everything it did is in there; your settings come along.**
+
 > **All rights reserved.** You may install Running on Empty and use it for your own play. Copying, changing or reusing its code, designs, artwork or texts, or uploading it anywhere else, is not allowed without written permission. See [LICENSE](LICENSE).
 
 An addon for **World of Warcraft: Forever**. What you run on, close to your character: health, mana, rage or energy, combo points, casts, swings, totems, ammo and shards.
