@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffe0a87fRunning on Empty|r
+## Notes: What you run on, close to your character: health, mana, rage or energy, combo points, casts, swings, totems, ammo and shards.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: RunningOnEmptyDB
+## IconTexture: Interface\AddOns\RunningOnEmpty\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Parts.lua
+Main.lua

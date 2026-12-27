@@ -1,0 +1,9 @@
+package-as: RunningOnEmpty
+
+move-folders:
+  RunningOnEmpty/RunningOnEmpty: RunningOnEmpty
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
